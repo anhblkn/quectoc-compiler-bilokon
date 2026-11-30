@@ -1,0 +1,6 @@
+1:1  KW_LET  let
+1:5  IDENTIFIER  x
+1:7  ASSIGN  =
+1:9  INT_LITERAL  1
+1:10  SEMICOLON  ;
+SCAN_ERROR  tokens=5  errors=1

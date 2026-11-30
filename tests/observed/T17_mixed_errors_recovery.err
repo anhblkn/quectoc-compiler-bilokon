@@ -1,0 +1,5 @@
+1:9  LEX_ERROR  invalid integer spelling
+2:9  LEX_ERROR  unexpected character
+3:7  LEX_ERROR  unterminated string
+4:9  LEX_ERROR  invalid integer spelling
+6:1  LEX_ERROR  unterminated block comment

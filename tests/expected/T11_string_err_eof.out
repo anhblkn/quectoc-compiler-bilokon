@@ -1,0 +1,6 @@
+1:1  KW_LET  let
+1:5  IDENTIFIER  s
+1:7  ASSIGN  =
+1:9  STRING_BEGIN  "
+1:10  STRING_TEXT  abc
+SCAN_ERROR  tokens=5  errors=1

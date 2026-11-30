@@ -1,0 +1,24 @@
+1:1  LEX_ERROR  invalid integer spelling
+1:7  LEX_ERROR  invalid integer spelling
+1:10  LEX_ERROR  invalid integer spelling
+1:13  LEX_ERROR  invalid integer spelling
+1:17  LEX_ERROR  invalid integer spelling
+1:22  LEX_ERROR  invalid integer spelling
+1:28  LEX_ERROR  invalid integer spelling
+1:32  LEX_ERROR  invalid integer spelling
+1:35  LEX_ERROR  invalid integer spelling
+1:41  LEX_ERROR  invalid integer spelling
+1:45  LEX_ERROR  invalid integer spelling
+1:51  LEX_ERROR  invalid integer spelling
+2:1  LEX_ERROR  invalid integer spelling
+2:17  LEX_ERROR  invalid integer spelling
+3:1  LEX_ERROR  invalid integer spelling
+3:6  LEX_ERROR  invalid integer spelling
+3:10  LEX_ERROR  invalid integer spelling
+3:17  LEX_ERROR  invalid integer spelling
+4:2  LEX_ERROR  invalid integer spelling
+4:8  LEX_ERROR  invalid integer spelling
+4:11  LEX_ERROR  unexpected character
+4:12  LEX_ERROR  unexpected character
+4:14  LEX_ERROR  unexpected character
+4:16  LEX_ERROR  unexpected character
